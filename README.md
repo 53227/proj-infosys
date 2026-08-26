@@ -1,76 +1,148 @@
-# SkillConnect 🚀
+# Web Platform for Freelance Services and Skill Matching
 
-> **Live Demo:** [https://proj-infosys.onrender.com](https://proj-infosys.onrender.com)
+## 📌 Project Overview
 
-SkillConnect is a comprehensive web platform designed to bridge the gap between freelancers and recruiters. It facilitates seamless skill matching, job posting, and application management, empowering users to connect and collaborate effectively.
+A web-based freelance platform developed during the **Infosys Springboard Internship** to connect clients with freelancers based on their skills, project requirements, and service needs.
 
-## ✨ Features
+The platform provides a structured environment where users can explore freelance services, manage projects, and find suitable talent based on skills and requirements.
 
-- **User Roles:** Dedicated dashboards for **Freelancers** and **Recruiters**.
-- **Job Management:**
-  - Recruiters can post, edit, and manage job listings.
-  - Freelancers can browse, filter, and apply for jobs.
-- **Smart Matching:** Skill-based matching to connect the right talent with the right opportunities.
-- **AI Integration:** Powered by **Google Gemini** for enhanced features (e.g., content generation, recommendations).
-- **Application Tracking:** Track the status of job applications in real-time.
-- **Modern UI:** Built with **HTML,CSS and JS** for a responsive and visually appealing experience.
-- **Secure Authentication:** CSRF-based authentication for secure access.
+## 🎯 Objectives
 
-## 🛠️ Tech Stack
+* Connect clients with suitable freelancers.
+* Enable freelancers to showcase their skills and services.
+* Simplify the process of finding and hiring freelancers.
+* Provide an organized platform for managing freelance projects.
+* Improve skill-based matching between clients and freelancers.
+
+## ✨ Key Features
+
+* **User Registration & Login** – Secure account creation and authentication.
+* **Freelancer Profiles** – Freelancers can display their skills, experience, and services.
+* **Service Listings** – Users can browse available freelance services.
+* **Skill-Based Matching** – Helps identify freelancers based on required skills.
+* **Project Management** – Supports interaction between clients and freelancers for project requirements.
+* **Responsive Interface** – User-friendly interface accessible across different screen sizes.
+
+## 🛠️ Technologies Used
 
 ### Frontend
-- **HTML** (Structured Markup Language)
-- **CSS** (Styling)
+
+* HTML
+* CSS
+* JavaScript
 
 ### Backend
-- **Django** & **Django REST Framework**
-- **Simple CSRF** (Authentication)
-- **SQLite** Production Database / Dev
-- **WhiteNoise** (Static File Serving)
-- **Google Generative AI SDK**
 
-## 🚀 Getting Started
+* Python
+* Django
 
-Follow these instructions to set up the project locally.
+### Database
 
-### Prerequisites
-- Python 3.12+
-- Django
+* MySQL
 
-### Backend Setup
+### Development Tools
 
-1. **Clone the repository:**
-   ```bash
-   git clone <repository-url>
-   cd <repository-directory>
-   ```
+* Visual Studio Code
+* Git
+* GitHub
 
-2. **Create and activate a virtual environment:**
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate  # On Windows use: .venv\Scripts\activate
-   ```
+## 🏗️ Project Structure
 
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
+```text
+proj-infosys/
+│
+├── frontend/
+├── backend/
+├── templates/
+├── static/
+├── manage.py
+├── requirements.txt
+└── README.md
+```
 
-4. **Apply migrations:**
-   ```bash
-   python manage.py migrate
-   ```
+> The exact structure may vary depending on the project modules and configuration.
 
-5. **Run the development server:**
-   ```bash
-   python manage.py runserver
-   ```
+## ⚙️ Installation & Setup
 
-## 🤝 Contributing
+### 1. Clone the repository
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+```bash
+git clone https://github.com/53227/proj-infosys.git
+```
 
----
+### 2. Navigate to the project directory
 
+```bash
+cd proj-infosys
+```
 
-*Verified Live Deployment:* [https://proj-infosys.onrender.com](https://proj-infosys.onrender.com)
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the virtual environment
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Configure the database
+
+Update the database configuration in the Django settings according to your local MySQL setup.
+
+### 7. Apply migrations
+
+```bash
+python manage.py migrate
+```
+
+### 8. Run the application
+
+```bash
+python manage.py runserver
+```
+
+Open the application in your browser at:
+
+```text
+http://127.0.0.1:8000/
+```
+
+## 👩‍💻 Internship
+
+This project was developed as part of the **Infosys Springboard Internship**, providing practical experience in web application development, database integration, frontend/backend development, and Git-based project collaboration.
+
+## 📚 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+* Full-stack web application development
+* Django-based backend development
+* Database integration using MySQL
+* Frontend development using HTML, CSS, and JavaScript
+* User authentication and application workflows
+* Git and GitHub version control
+* Collaborative software development
+
+## 🚀 Future Enhancements
+
+* Advanced freelancer recommendation system
+* AI-based skill matching
+* Online payment integration
+* Real-time chat between clients and freelancers
+* Freelancer ratings and reviews
+* Project notifications and status tracking
+
+## 📄 License
+
+This project was developed for educational and internship purposes as part of the Infosys Springboard program.
